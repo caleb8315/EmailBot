@@ -598,5 +598,35 @@
     ],
     "meta": {},
     "finished_at": "2026-11-15T19:29:11.327Z"
+  },
+  {
+    "id": "1a204f36303-e377f4db",
+    "engine": "weekly_digest",
+    "started_at": "2026-11-22T20:29:49.187Z",
+    "status": "error",
+    "records_in": 0,
+    "records_out": 0,
+    "ai_calls_used": 0,
+    "errors": [
+      "Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 46e09a7af769-8631692f049sm7183305a34.25 - gsmtp"
+    ],
+    "meta": {
+      "mode": "weekly"
+    },
+    "finished_at": "2026-11-22T20:29:50.268Z"
+  },
+  {
+    "id": "1a204f3664f-33f18503",
+    "engine": "digest",
+    "started_at": "2026-11-22T20:29:50.031Z",
+    "status": "error",
+    "records_in": 0,
+    "records_out": 0,
+    "ai_calls_used": 0,
+    "errors": [
+      "No Supabase connection"
+    ],
+    "meta": {},
+    "finished_at": "2026-11-22T20:29:50.032Z"
   }
 ]
