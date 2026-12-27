@@ -198,5 +198,13 @@
     "source": "digest",
     "message": "weekly digest failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials af79cd13be357-953725c0feasm153140085a.38 - gsmtp",
     "meta": {}
+  },
+  {
+    "id": "1a2b8cb4abc-a83028f1",
+    "created_at": "2026-12-27T18:37:40.412Z",
+    "level": "error",
+    "source": "digest",
+    "message": "weekly digest failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-8f24629fba4sm18635568b3a.55 - gsmtp",
+    "meta": {}
   }
 ]
